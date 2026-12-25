@@ -1,4 +1,4 @@
-#include <iostream>
+ï»¿#include <iostream>
 #include <string>
 #include <iomanip>
 #include <cstdlib>
@@ -9,7 +9,7 @@
 
 using namespace std;
 const string ClientsFileName = "Client.txt";
-// ßÊÈ Çááå ÃÌÑß æÑİÚ ŞÏÑß¡ æÑÍã Çááå æÇáÏíß¡ æÌÚá ßá ãÇ äÊÚáãå ãäß İí ãíÒÇä ÍÓäÇÊß
+// ÙƒØªØ¨ Ø§Ù„Ù„Ù‡ Ø£Ø¬Ø±Ùƒ ÙˆØ±ÙØ¹ Ù‚Ø¯Ø±ÙƒØŒ ÙˆØ±Ø­Ù… Ø§Ù„Ù„Ù‡ ÙˆØ§Ù„Ø¯ÙŠÙƒØŒ ÙˆØ¬Ø¹Ù„ ÙƒÙ„ Ù…Ø§ Ù†ØªØ¹Ù„Ù…Ù‡ Ù…Ù†Ùƒ ÙÙŠ Ù…ÙŠØ²Ø§Ù† Ø­Ø³Ù†Ø§ØªÙƒ
 
 int GetRandomNumber(int From, int To)
 {
@@ -68,7 +68,7 @@ void SumMatixRowsInArry(int arr[3][3], int arry[3], short r, short c)
 }
 void PrintEachRowSum(int arr[3][3], short Rows, short Cols)
 {
-	cout << "\nThe the following are the sum of each row in the matrix:\n";
+	cout << "\nThe following are the sum of each row in the matrix:\n";
 	for (int i = 0; i < Rows; i++)
 	{
 		cout << "Rows " << i + 1 << " sum : " << RowSum(arr, i, Cols) << endl;
@@ -76,7 +76,7 @@ void PrintEachRowSum(int arr[3][3], short Rows, short Cols)
 }
 void PrintRowsSumArray(int arr[3], short r)
 {
-	cout << "\nThe the following are the sum of each row in the matrix:\n";
+	cout << "\nThe following are the sum of each row in the matrix:\n";
 	for (int i = 0; i < r; i++)
 	{
 		cout << "Rows " << i + 1 << " sum : " << arr[i] << endl;
@@ -101,7 +101,7 @@ void SumMatixColsInArry(int arr[3][3], int arrSum[3], short Rows, short Cols)
 }
 void PrintColsSumArray(int arr[3], short length)
 {
-	cout << "\nThe the following are the sum of each col in the matrix:\n";
+	cout << "\nThe following are the sum of each col in the matrix:\n";
 	for (short i = 0; i < length; i++)
 	{
 		cout << " Col " << i + 1 << " Sum = " << arr[i] << endl;
@@ -328,7 +328,7 @@ vector<int> problem21(int Lingth)
 }
 void PrintFibonacciUsingLoop(short Lingth)
 {
-	int FebNumber = 0; //ÇáÑŞã ÇáÊÇáí
+	int FebNumber = 0; //Ø§Ù„Ø±Ù‚Ù… Ø§Ù„ØªØ§Ù„ÙŠ
 	int Prev2 = 0, Prev1 = 1;
 	cout << "1 ";
 	for (short i = 2; i <= Lingth; ++i)
@@ -770,7 +770,7 @@ sClient ConvertLinetoRecord(string Line, string Seperator = "#//#")
 void PrintClientRecord(sClient Client)
 {
 	cout << "\n\nThe following is the extracted client record:\n";
-	cout << "\nAccout Number: " << Client.AccountNumber;
+	cout << "\nAccount Number: " << Client.AccountNumber;
 	cout << "\nPin Code : " << Client.PinCode;
 	cout << "\nName : " << Client.Name;
 	cout << "\nPhone : " << Client.Phone;
@@ -837,7 +837,7 @@ void PrintAllClientsData(vector<sClient> vLines)
 	cout << "\n_______________________________________________________";
 	cout << "_________________________________________\n" << endl;
 
-	cout << "| " << left << setw(15) << "Accout Number";
+	cout << "| " << left << setw(15) << "Account Number";
 	cout << "| " << left << setw(10) << "Pin Code";
 	cout << "| " << left << setw(40) << "Client Name";
 	cout << "| " << left << setw(12) << "Phone";
@@ -879,7 +879,7 @@ vector <sClient> LoadCleintsDataFromFile(string FileName)
 void PrintClientCard(sClient Client)
 {
 	cout << "\nThe following are the client details:\n";
-	cout << "\nAccout Number: " << Client.AccountNumber;
+	cout << "\nAccount Number: " << Client.AccountNumber;
 	cout << "\nPin Code : " << Client.PinCode;
 	cout << "\nName : " << Client.Name;
 	cout << "\nPhone : " << Client.Phone;
@@ -948,6 +948,7 @@ bool DeleteClientByAccountNumber(string AccountNumber, vector<sClient>& vClients
 			cout << "\n\nClient Deleted Successfully.";
 			return true;
 		}
+		return false;
 	}
 	else
 	{
@@ -1000,6 +1001,7 @@ bool UpdateClientByAccountNumber(string AccountNumber, vector<sClient>& vClients
 			cout << "\n\nClient Updated Successfully.";
 			return true;
 		}
+		return false;
 	}
 	else
 	{
@@ -1055,7 +1057,7 @@ int main()
 	//cout << C;
 
 
-	system("pause>0");
+	system("pause>nul");
 
 
 
